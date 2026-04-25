@@ -1,0 +1,100 @@
+# Environment & Secrets
+.env
+.env.*
+*.env
+!.env.example
+
+# API Keys & Credentials
+secrets.json
+credentials.json
+*_credentials.*
+*_secrets.*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.venv/
+venv/
+env/
+ENV/
+
+# LangChain / LLM Specific
+.langchain/
+langchain.db
+langchain_cache/
+*.vectorstore
+chroma_db/
+faiss_index/
+pinecone_index/
+weaviate_data/
+
+# LLM Cache & Outputs
+llm_cache/
+response_cache/
+embeddings_cache/
+*.cache
+*.pkl
+*.pickle
+
+# Vector Store Files
+*.faiss
+*.index
+*.bin
+*.npy
+vectorstore/
+vector_db/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb  # optional — remove if you want to track notebooks
+
+# Logs & Traces
+*.log
+logs/
+langsmith_traces/
+tracing/
+*.trace
+
+# Data & Documents
+data/raw/
+data/processed/
+documents/
+uploads/
+*.pdf
+*.csv  # optional — remove if you track data files
+*.json  # be careful — only if JSON files are generated artifacts
+
+# Model Files
+*.gguf
+*.ggml
+*.bin
+models/
+fine_tuned_models/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Temporary
+tmp/
+temp/
+.tmp/

@@ -1,0 +1,14 @@
+langchain
+langchain-community
+langchain-core
+python-dotenv
+pypdf
+Pymupdf
+faiss-cpu
+langchain-ollama
+chromadb
+langchain-chroma
+fastapi
+streamlit
+requests
+uvicorn 
